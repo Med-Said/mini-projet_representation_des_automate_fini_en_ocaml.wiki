@@ -9,4 +9,4 @@ you may need to see those exemples in order to understand well .
 
 . any  using not in education domain require owner accord :)
 
-.all the the project comments are in french. (toutes les commentaire du projet sont en francais)
+.all the the project comments are in french. (toutes les commentaires du projet sont en francais)
